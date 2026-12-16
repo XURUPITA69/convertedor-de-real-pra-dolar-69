@@ -1,0 +1,1 @@
+print('lukinhaS e receba')
